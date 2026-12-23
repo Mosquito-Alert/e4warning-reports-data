@@ -1,10 +1,10 @@
 {
   "region": "brazil",
-  "pulled": "2026-12-20 23:00",
-  "reports": 1419,
+  "pulled": "2026-12-22 23:00",
+  "reports": 1420,
   "types": ["adult", "bite", "site"],
   "reports_by_type": {
-    "adult": 682,
+    "adult": 683,
     "bite": 587,
     "site": 150
   },
@@ -15,7 +15,7 @@
     "koreicus": 0,
     "culex": 5,
     "other": 113,
-    "none": 554
+    "none": 555
   },
   "adults_validated": 127,
   "species": ["aegypti", "albopictus"],
@@ -24,7 +24,7 @@
     "albopictus": 3
   },
   "first_day": "2015-12-14",
-  "last_day": "2026-12-10",
+  "last_day": "2026-12-21",
   "by_year": [
     {
       "year": 2019,
@@ -186,7 +186,7 @@
     {
       "year": 2026,
       "type": "adult",
-      "reports": 71
+      "reports": 72
     },
     {
       "year": 2026,
