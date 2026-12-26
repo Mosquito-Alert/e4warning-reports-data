@@ -1,6 +1,6 @@
 {
   "region": "brazil",
-  "pulled": "2026-12-24 23:00",
+  "pulled": "2026-12-25 23:00",
   "reports": 1420,
   "types": ["adult", "bite", "site"],
   "reports_by_type": {
