@@ -2848,6 +2848,7 @@ date,lon,lat,species,source,type,validated
 2026-06-14,22.9795,40.6185,,,adult,false
 2026-06-14,22.9795,40.6185,culex,expert,adult,true
 2026-06-14,22.9795,40.6185,,,adult,false
+2026-06-14,22.9795,40.6185,,,adult,false
 2026-06-14,22.9795,40.6185,culex,expert,adult,true
 2026-06-14,22.9797,40.6186,culex,ai,adult,false
 2026-06-15,24.5116,35.3515,,,adult,false
@@ -2919,7 +2920,6 @@ date,lon,lat,species,source,type,validated
 2026-06-28,22.9795,40.6185,culex,ai,adult,false
 2026-06-28,22.9796,40.6185,culex,ai,adult,false
 2026-06-28,22.9796,40.6185,culex,ai,adult,false
-2026-06-28,22.9797,40.6186,albopictus,ai,adult,false
 2026-06-28,22.9797,40.6186,albopictus,ai,adult,false
 2026-06-28,22.9797,40.6186,albopictus,ai,adult,false
 2026-06-29,22.9795,40.6186,culex,ai,adult,false
